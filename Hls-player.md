@@ -11,3 +11,6 @@
                     <video-js id="video" class="vjs-default-skin group1-video"  width="640"  height="268"  onplay="videoStart()" data-contentid="${'$'}{contentId}" data-sessionid="${'$'}{sessionId}"  controls autoplay onended="videoEnd()" >
                                   <source src="${'$'}{streamingUrl}" type="application/x-mpegURL">
                                    </video-js>
+<script>
+    var player = videojs('my_video_1');
+</script>
