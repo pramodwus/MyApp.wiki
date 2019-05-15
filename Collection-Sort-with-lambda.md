@@ -1,0 +1,1 @@
+	Collections.sort(contentList, (o1, o2) -> o2.getContentTypeId() - o1.getContentTypeId());
