@@ -1,0 +1,1 @@
+https://github.com/juanfrans/notes/wiki/Basic-Commands-(Terminal)
