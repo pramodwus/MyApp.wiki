@@ -1,0 +1,1 @@
+ select count(*),group_concat(config_value),CASE when config_value='1' then mapped_id when config_value='4' then mapped_id when config_value='10' then mapped_id when config_value='23' then mapped_id when config_value='Chapter1' then mapped_id when config_value='Act3' then mapped_id end question_id from tag_mapping where mapped_type='question' group by question_id
